@@ -13,4 +13,16 @@ public class FizzBuzzTest {
         assertEquals("2", fb.convert(2));
         assertEquals("4", fb.convert(4));
     }
+
+    @Test
+    void convertReturnsFizzForMultipleOfThree() {
+        assertEquals("Fizz", fb.convert(3));
+        assertEquals("Fizz", fb.convert(99));
+    }
+
+    @Test
+    void convertReturnsBuzzForMultipleOfFive() {
+        assertEquals("Buzz", fb.convert(5));
+        assertEquals("Buzz", fb.convert(100));
+    }
 }
