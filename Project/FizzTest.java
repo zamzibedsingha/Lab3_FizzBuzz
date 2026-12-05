@@ -10,4 +10,24 @@ public class FizzTest {
     void shouldBeFizzFor3(){
         assertTrue(fizzBuzz.isFizz(3));
     }
+
+    @Test
+    void shouldBeFizzFor6() {
+        assertTrue(fizzBuzz.isFizz(6));
+    }
+
+    @Test
+    void shouldBeFizzFor9() {
+        assertTrue(fizzBuzz.isFizz(9));
+    }
+
+    @Test
+    void shouldNotBeFizzFor4() {
+        assertFalse(fizzBuzz.isFizz(4));
+    }
+
+    @Test
+    void shouldNotBeFizzFor5() {
+        assertFalse(fizzBuzz.isFizz(5));
+    }
 }
