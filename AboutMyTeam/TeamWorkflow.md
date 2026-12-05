@@ -52,5 +52,3 @@
 - `git pull` ทุกครั้งก่อนเริ่มทำงาน
 - Commit message ต้องบอกว่าทำอะไร เช่น `Add failing test for FizzBuzz (RED)`, `Implement FizzBuzz to pass test (GREEN)`
 - ไม่ Commit ไฟล์ที่ IDE หรือ Compiler สร้างขึ้นเอง (เช่น `*.class`, `.idea/`, `bin/`) โดยกำหนดใน `.gitignore`
-
-## ภาพประกอบ: ลำดับการทำงานและการ Merge
