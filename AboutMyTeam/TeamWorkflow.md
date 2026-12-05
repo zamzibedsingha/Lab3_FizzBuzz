@@ -14,6 +14,12 @@
 - Visual Studio Code + Extension Pack for Java
 - Git และ GitHub
 
+## เครื่องมือที่ใช้
+
+- Java และ JUnit 5 (`junit-platform-console-standalone`) เก็บไว้ในโฟลเดอร์ `lib/` ของแต่ละเครื่อง
+- Visual Studio Code + Extension Pack for Java
+- Git และ GitHub
+
 ## การแบ่งงาน
 
 แบ่งงานตามเงื่อนไขของโปรแกรม FizzBuzz โดยแยกแต่ละเงื่อนไขเป็น method ของตนเอง
