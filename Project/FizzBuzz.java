@@ -1,8 +1,18 @@
+
 package Project;
 
 public class FizzBuzz {
 
     public String convert(int number) {
+        if (isFizz(number) && isBuzz(number)) {
+            return "FizzBuzz";
+        }
+        if (isFizz(number)) {
+            return "Fizz";
+        }
+        if (isBuzz(number)) {
+            return "Buzz";
+        }
         return String.valueOf(number);
     }
 
