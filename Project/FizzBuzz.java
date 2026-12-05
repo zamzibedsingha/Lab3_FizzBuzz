@@ -4,8 +4,14 @@ package Project;
 public class FizzBuzz {
 
     public String convert(int number) {
-        if (number % 3 ==0 && number % 5 ==0){
+        if (isFizz(number) && isBuzz(number)) {
             return "FizzBuzz";
+        }
+        if (isFizz(number)) {
+            return "Fizz";
+        }
+        if (isBuzz(number)) {
+            return "Buzz";
         }
         return String.valueOf(number);
     }
